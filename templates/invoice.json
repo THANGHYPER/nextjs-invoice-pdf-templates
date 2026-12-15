@@ -1,0 +1,32 @@
+{
+  "brandName": "Northstar Creative LLC",
+  "accentColor": "#1558C9",
+  "invoiceNumber": "INV-2026-084",
+  "status": "DUE ON RECEIPT",
+  "issueDate": "2026-12-06",
+  "dueDate": "2026-12-20",
+  "currency": "$",
+  "from": "Northstar Creative LLC\n548 Market St, San Francisco, CA\nbilling@northstar.example",
+  "to": "Acme Commerce Inc.\nAttn: Accounts Payable\nap@acme.example",
+  "items": [
+    {
+      "description": "TikTok Shop Creative Pack (12 short videos)",
+      "qty": 1,
+      "unitPrice": 1200
+    },
+    {
+      "description": "Automated Catalog CSV Cleanup & QA",
+      "qty": 2,
+      "unitPrice": 195
+    },
+    {
+      "description": "Custom PDF Invoice API Integration",
+      "qty": 1,
+      "unitPrice": 450
+    }
+  ],
+  "taxRate": 8.5,
+  "discount": 100,
+  "paymentUrl": "https://onyxcine.com/pdf",
+  "notes": "Thank you for your business. Wire or card settlement accepted within 14 days."
+}

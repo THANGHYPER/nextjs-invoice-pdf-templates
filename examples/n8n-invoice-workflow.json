@@ -1,0 +1,78 @@
+{
+  "name": "Onyxcine Invoice PDF Generator (Zero Docker)",
+  "nodes": [
+    {
+      "parameters": {
+        "httpMethod": "POST",
+        "path": "generate-invoice-pdf",
+        "responseMode": "responseNode",
+        "options": {}
+      },
+      "id": "1a2b3c4d-0001-4000-8000-000000000001",
+      "name": "Webhook Invoice Payload",
+      "type": "n8n-nodes-base.webhook",
+      "typeVersion": 2,
+      "position": [240, 300]
+    },
+    {
+      "parameters": {
+        "operation": "renderTemplate",
+        "template": "invoice",
+        "dataJson": "={{ JSON.stringify($json) }}"
+      },
+      "id": "1a2b3c4d-0002-4000-8000-000000000002",
+      "name": "Onyxcine PDF",
+      "type": "n8n-nodes-onyxcine-pdf.onyxcinePdf",
+      "typeVersion": 1,
+      "position": [520, 300],
+      "credentials": {
+        "onyxcinePdfApi": {
+          "id": "YOUR_ONYXCINE_CREDENTIAL_ID",
+          "name": "Onyxcine PDF API"
+        }
+      }
+    },
+    {
+      "parameters": {
+        "respondWith": "binary",
+        "options": {}
+      },
+      "id": "1a2b3c4d-0003-4000-8000-000000000003",
+      "name": "Return PDF Binary",
+      "type": "n8n-nodes-base.respondToWebhook",
+      "typeVersion": 1.1,
+      "position": [800, 300]
+    }
+  ],
+  "connections": {
+    "Webhook Invoice Payload": {
+      "main": [
+        [
+          {
+            "node": "Onyxcine PDF",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Onyxcine PDF": {
+      "main": [
+        [
+          {
+            "node": "Return PDF Binary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "active": false,
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

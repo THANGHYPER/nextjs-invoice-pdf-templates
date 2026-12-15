@@ -1,0 +1,25 @@
+{
+  "brandName": "Hyper Automation Lab",
+  "accentColor": "#1558C9",
+  "projectTitle": "Automated Invoice & Report Pipeline (n8n + API)",
+  "clientName": "Pacific Logistics Group",
+  "preparedDate": "2026-12-06",
+  "validUntil": "2026-12-21",
+  "summary": "Eliminate manual Word-to-PDF export work by connecting CRM deal stages directly to print-ready PDF contracts and client receipts.",
+  "deliverables": [
+    "Custom HTML/JSON invoice, receipt, and packing slip templates",
+    "n8n workflow webhook pipeline with automatic Slack & email delivery",
+    "Zero-maintenance headless rendering with full Unicode font support"
+  ],
+  "pricing": [
+    {
+      "phase": "Phase 1: Template & API Integration",
+      "amount": "$1,400"
+    },
+    {
+      "phase": "Phase 2: Automated Testing & Handoff",
+      "amount": "$600"
+    }
+  ],
+  "terms": "50% deposit on kickoff, 50% upon production sign-off. Includes 30 days of monitoring."
+}

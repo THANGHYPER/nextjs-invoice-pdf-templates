@@ -1,0 +1,23 @@
+{
+  "brandName": "Onyxcine Studio",
+  "accentColor": "#1558C9",
+  "receiptNumber": "REC-99412",
+  "paidAt": "2026-12-06 14:22 UTC",
+  "customerName": "Elena Vance",
+  "customerEmail": "elena@ridgegoods.com",
+  "paymentMethod": "Visa ending in 4242 (Polar MoR)",
+  "currency": "$",
+  "items": [
+    {
+      "description": "Onyxcine PDF Starter Plan (3,000 renders/mo)",
+      "qty": 1,
+      "amount": 15
+    },
+    {
+      "description": "One-Time 5,000 Credit Rollover Pack",
+      "qty": 1,
+      "amount": 19
+    }
+  ],
+  "note": "Unused monthly credits roll over automatically up to 6,000 renders."
+}

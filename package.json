@@ -1,0 +1,19 @@
+{
+  "name": "nextjs-invoice-pdf-templates",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Zero-Puppeteer MIT JSON templates, Next.js App Router route, Cloudflare Worker handler, and n8n workflow for PDF invoices, receipts, AI reports, proposals, certificates, and 1200x630 OG cards.",
+  "license": "MIT",
+  "homepage": "https://onyxcine.com/pdf/templates/invoice-pdf-api",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/THANGHYPER/nextjs-invoice-pdf-templates.git"
+  },
+  "scripts": {
+    "test": "node --test"
+  },
+  "dependencies": {
+    "onyxcine-pdf": "^1.0.0"
+  }
+}

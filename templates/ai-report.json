@@ -1,0 +1,24 @@
+{
+  "brandName": "Onyxcine Intelligence",
+  "accentColor": "#1558C9",
+  "title": "Q4 TikTok Shop & Catalog Margin Brief",
+  "subtitle": "Automated weekly audit generated from live SKU & Spark Ads telemetry",
+  "date": "2026-12-06",
+  "author": "Automated Ops Agent",
+  "metrics": [
+    {
+      "label": "Net Margin After Returns",
+      "value": "28.4%"
+    },
+    {
+      "label": "Break-Even ROAS",
+      "value": "2.35x"
+    },
+    {
+      "label": "Flagged CSV Rows",
+      "value": "14 fixed"
+    }
+  ],
+  "markdownBody": "## Executive Summary\n\nTwo high-velocity SKUs crossed **3.1x channel median lift** while shipping costs remained flat.\n\n### Priority Actions\n- Keep Spark Ads spend capped under **22% of gross margin** until return rate drops below 6%.\n- Standardize European semicolon supplier sheets before Monday restock.\n\n| SKU | Gross Price | Net Profit | Status |\n|---|---|---|---|\n| Magnetic Stand V2 | $29.00 | $8.45 | Scale |\n| Silicone Travel Kit | $19.50 | $3.10 | Hold |",
+  "footerNote": "Confidential internal brief. Generated automatically via Onyxcine PDF API."
+}
