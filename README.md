@@ -51,6 +51,7 @@ node examples/node-generate.mjs og-card
 - **SDK (ESM + CJS):** [`onyxcine-pdf` on npm](https://www.npmjs.com/package/onyxcine-pdf) · [GitHub](https://github.com/THANGHYPER/onyxcine-pdf)
 - **MCP Server (5 tools):** [`onyxcine-pdf-mcp` on npm](https://www.npmjs.com/package/onyxcine-pdf-mcp) · [GitHub](https://github.com/THANGHYPER/onyxcine-pdf-mcp)
 - **n8n Community Node:** [`n8n-nodes-onyxcine-pdf` on npm](https://www.npmjs.com/package/n8n-nodes-onyxcine-pdf) · [GitHub](https://github.com/THANGHYPER/n8n-nodes-onyxcine-pdf)
+- **GitHub Action (CI/CD):** [Onyxcine PDF & OG Image Generator on GitHub Marketplace](https://github.com/marketplace/actions/onyxcine-pdf-og-image-generator) · [GitHub](https://github.com/THANGHYPER/onyxcine-pdf-action)
 - **API Reference:** https://onyxcine.com/pdf/docs
 
 ## Tests
