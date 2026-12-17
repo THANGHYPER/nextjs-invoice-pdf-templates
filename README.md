@@ -3,7 +3,8 @@
 Production-ready JSON document schemas and copy-paste runtime starters for **invoices, payment receipts, executive AI markdown reports, client proposals, completion certificates, and `1200x630` Open Graph PNG cards** using the zero-dependency [`onyxcine-pdf`](https://www.npmjs.com/package/onyxcine-pdf) SDK (`0 KB` Chromium bundle).
 
 - **Live Invoice Template Guide & Schema Preview:** https://onyxcine.com/pdf/templates/invoice-pdf-api
-- **Interactive Playground & Free API Key (50 renders/mo, 15s Email OTP, no card):** https://onyxcine.com/pdf#api-keys
+- **Interactive Playground & Free API Key (50 renders/mo, 15s Email OTP, no card, code `FOUNDING15` for 15% off direct plans):** https://onyxcine.com/pdf#api-keys
+- **RapidAPI Hub (1-Click PayPal / Card Billing):** https://rapidapi.com/StudioOnyxcine/api/onyxcine-pdf-og-image-api
 - **Open CC-BY-4.0 Serverless Bundle & TCO Benchmark:** https://onyxcine.com/pdf/benchmark
 
 ## Why Use JSON Templates Instead of Bundling Chromium?
